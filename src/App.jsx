@@ -1,15 +1,43 @@
 import { useState, useContext } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+import SearchBar from './components/SearchBar';
+import TrackList from './components/TrackList';
+import SearchResults from './components/SearchResults';
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const hardCodeTracklist = [
+    {
+      name: 'Futures',
+      artist: 'Jimmy Eat World',
+      album: 'Futures',
+      id: 1
+    },
+    {
+      name: 'Pain',
+      artist: 'Jimmy Eat World',
+      album: 'Bleed American',
+      id: 2
+    },
+    {
+      name: 'The Middle',
+      artist: 'Jimmy Eat World',
+      album: 'Bleed American',
+      id: 3
+    }
+  ];
 
   return (
     <>
-      <section id="center">
+      <section id="search">
+        <SearchBar />
+      </section>
+      <section>
+        <SearchResults />
+        <TrackList tracks={hardCodeTracklist} />
+      </section>
+
+
+      {/* <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
@@ -111,7 +139,7 @@ function App() {
             </li>
           </ul>
         </div>
-      </section>
+      </section> */}
 
       <div className="ticks"></div>
       <section id="spacer"></section>
