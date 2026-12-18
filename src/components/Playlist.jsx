@@ -1,8 +1,10 @@
-function Playlist() {
+import TrackListing from "./TrackListing";
+
+function Playlist({ playlist }) {
     return (
         <div className="playlist">
             <h2>Playlist</h2>
-            {/* Render playlist items here */}
+            <TrackListing tracks={playlist} />
         </div>
     );
 }

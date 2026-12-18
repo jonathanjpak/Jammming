@@ -1,8 +1,8 @@
-function Track() {
+function Track({ track }) {
     return (
         <div className="track">
-            <h3>Track Title</h3>
-            <p>Artist Name</p>
+            <h3>{track.name}</h3>
+            <p>{track.artist} - {track.album}</p>
         </div>
     );
 }

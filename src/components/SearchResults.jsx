@@ -1,9 +1,11 @@
-function SearchResults() {
+import TrackListing from './TrackListing';
+
+function SearchResults({ results }) {
     return (
-        <div className="search-results">
-            <h2>Search Results</h2>
-            {/* Render search results here */}
-        </div>
+        <>
+            <h2>Results</h2>
+            <TrackListing tracks={results} />
+        </>
     );
 }
 
